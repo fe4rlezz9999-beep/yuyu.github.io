@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FEARLESS Mobile - First Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background-color: #ff5722;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #333;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+
+    nav ul li a:hover {
+      background-color: #575757;
+      border-radius: 4px;
+    }
+
+    /* Hero Section with direct image background */
+    .hero {
+      background-image: url("https://www.shutterstock.com/shutterstock/videos/3594564361/thumb/1.jpg?ip=x480"); /* ផ្លាស់ជារូបអ្នកចង់ដាក់ */
+      background-size: cover;
+      background-position: center;
+      height: 500px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: rgb(255, 228, 50); /* អត្ថបទជាពណ៌ស */
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6); /* ធ្វើអោយអត្ថបទមើលច្បាស់លើរូប */
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+    }
+
+    .hero button {
+      padding: 12px 25px;
+      font-size: 1rem;
+      background-color: #ff5722;
+      color: rgb(255, 255, 255);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      background-color: #e64a19;
+    }
+
+    /* Features Section */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .feature-card {
+      background-color: rgb(144, 195, 239);
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 10px;
+      color: #ff5722;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FEARLESS Mobile</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="goods.html">Continue</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h2>Welcome to NithPozzSmos Phoneshop</h2>
+      <p>Good Product, Good Price, Good Service</p>
+      <button>Purchase Now</button>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <h3>Promotion</h3>
+      <p>New promotion every week</p>
+    </div>
+    <div class="feature-card">
+      <h3>Warranty</h3>
+      <p>1 year warranty for New Phone</p>
+    </div>
+    <div class="feature-card">
+      <h3>Service</h3>
+      <p>Customer support best of all time</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>ទំនាក់ទំនង: +855 9646 95 289 | Email: khenphanithmobile2233@email.com</p>
+    <p>&copy; 2026 FEARLESS Mobile Store</p>
+  </footer>
+
+</body>
+</html>

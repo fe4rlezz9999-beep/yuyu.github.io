@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nith mobile shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #ff5722;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background-color: #575757;
+            border-radius: 4px;
+        }
+
+        /* Main content */
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+
+        .product-card img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .product-card h3 {
+            margin: 10px 0 5px 0;
+        }
+
+        .product-card p {
+            color: #777;
+        }
+
+        .product-card .price {
+            font-weight: bold;
+            color: #ff5722;
+            margin-top: 10px;
+        }
+
+        .product-card button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: #ff5722;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .product-card button:hover {
+            background-color: #e64a19;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Nith pozz smos phoneshop</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="firstpage.html">First Page</a></li>
+            <li><a href="more.html">More</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2 style="text-align:center; margin-bottom:20px;">Menu</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://images.macrumors.com/t/sw9ltSyMoEJ0UJEiZpiPPj2FPEc=/1600x0/article-new/2024/11/iPhone-17-Pro-Dual-Tone-Rectangle-Feature-1.jpg" alt="iPhone 14">
+                <h3>iPhone 17 pro max</h3>
+                <p>Most Popular</p>
+                <div class="price">$1549</div>
+                <button>Add to Purchase</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://dmau.imgix.net/media/catalog/product/s/a/samsung_galaxy_s25_ultra_paisrdbqaet3r2wv.jpg" alt="Samsung S23">
+                <h3>Samsung S25 ultra</h3>
+                <p>Best for Ai</p>
+                <div class="price">$949</div>
+                <button>Add to Purchase</button>
+            </div>
+
+<div class="product-card">
+                <img src="https://728015.fs1.hubspotusercontent-na1.net/hubfs/728015/vivo%20x300%20series%20powered%20by%20MediaTek%20Dimensity%209500.jpg" alt="Pixel 7">
+                <h3>Vivo x300 pro</h3>
+                <p>King of camera</p>
+                <div class="price">$1099</div>
+                <button>Add to Purchase</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>ទំនាក់ទំនង: +855 94 46 95 289 | Email: khenphanithmobile2233@email.com</p>
+        <p>&copy; 2026 FEARLESS Mobile Store</p>
+    </footer>
+</body>
+</html>
